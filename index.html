@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pronóstico del tiempo</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon.png" type="image/png" sizes="32x32">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;800&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>El tiempo</h1>
+
+    <!-- Buscador -->
+    <form id="formulario">
+      <input id="ciudad" type="text" placeholder="Escribe una ciudad" aria-label="Ciudad" required>
+      <button type="submit">Buscar</button>
+    </form>
+
+    <!-- Tiempo actual -->
+    <section id="actual">
+      <p>Escribe una ciudad y pulsa «Buscar» para ver el tiempo.</p>
+    </section>
+
+    <!-- Proximos 4 dias -->
+    <section id="pronostico" hidden>
+      <h2>Próximos 4 días</h2>
+      <div id="dias"></div>
+    </section>
+  </main>
+
+  <script src="main.js"></script>
+</body>
+</html>
